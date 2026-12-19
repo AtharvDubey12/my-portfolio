@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Velvet to LaTeX: Building Velvex — Atharv</title>
+  <meta name="description" content="Starter blog post template covering Velvet and its transpiler Velvex." />
+  <meta name="theme-color" content="#000000" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lexend:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../styles.css" />
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-grid">
+      <a class="brand" href="../index.html" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">ATHARV</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html#cp-profile">CP</a>
+        <a href="../index.html#projects">PROJECTS</a>
+        <a href="../index.html#experience">EXPERIENCE</a>
+        <a href="../index.html#research">RESEARCH</a>
+        <a href="../index.html#contact">CONTACT</a>
+        <a href="../index.html#blog" class="is-active">BLOG</a>
+      </nav>
+
+      <div class="header-meta" aria-label="Status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="meta-text">BLOG</span>
+        <span class="meta-divider" aria-hidden="true">/</span>
+        <time class="meta-time" id="local-time" datetime="">--:--:--</time>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="article-main">
+    <div class="container">
+      <a class="article-back" href="../index.html#blog">← BACK TO BLOG</a>
+
+      <header class="article-header">
+        <div class="article-meta-bar">
+          <span>NO. 002</span>
+          <span>COMPILERS</span>
+          <time datetime="2026-11-28">NOV 28, 2026</time>
+          <span>TEMPLATE</span>
+        </div>
+        <h1 class="article-title">From Velvet to LaTeX: Building Velvex</h1>
+        <p class="article-subtitle">
+          Starter post template outlining syntax ergonomics, parsing trade-offs, and clean LaTeX transpilation.
+        </p>
+      </header>
+
+      <article class="article-body">
+        <div class="article-note">
+          This is a standalone HTML blog page template. Edit the sections below with real Velvet examples and Velvex compiler internals.
+        </div>
+
+        <h2>01 / Designing Velvet</h2>
+        <p>
+          Describe what felt verbose or error-prone in raw LaTeX and how Velvet simplifies authoring documents without losing expressiveness.
+        </p>
+
+        <h2>02 / The Velvex Transpilation Pipeline</h2>
+        <ul>
+          <li>Lexing and token structure for Velvet source files.</li>
+          <li>AST representation and validation passes.</li>
+          <li>Emitting readable, idiomatic LaTeX output.</li>
+        </ul>
+
+        <h2>03 / Trade-offs &amp; Edge Cases</h2>
+        <p>
+          Document interesting syntax collisions, escaping rules, or future language features you plan to explore.
+        </p>
+      </article>
+
+      <nav class="article-nav" aria-label="Post navigation">
+        <a href="designing-rune.html">← PREV: DESIGNING RUNE</a>
+        <a href="glide.html">NEXT: ENGINEERING GLIDE →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>© <span id="year">2026</span> ATHARV</span>
+      <span>SET IN LEXEND</span>
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

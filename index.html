@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atharv — Portfolio</title>
+  <meta name="description" content="Software engineer, competitive programmer, and researcher building platforms, execution engines, and language tooling." />
+  <meta name="theme-color" content="#000000" />
+
+  <!-- Lexend (main) + JetBrains Mono (terminal viewports) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Lexend:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top utilitarian navigation bar -->
+  <header class="site-header" id="top">
+    <div class="container header-grid">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">ATHARV</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#cp-profile">CP</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#research">RESEARCH</a>
+        <a href="#contact">CONTACT</a>
+        <a href="#blog">BLOG</a>
+      </nav>
+
+      <div class="header-meta" aria-label="Status">
+        <time class="meta-time" id="local-time" datetime="">--:--:--</time>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="index-bar">
+          <span>PORTFOLIO</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-main">
+            <h1 id="hero-heading" class="hero-title">
+              I build systems, that actually work.
+            </h1>
+          </div>
+
+          <aside class="hero-aside">
+            <p class="hero-lead">
+              Building developer platforms, sandboxed execution engines, and language tooling alongside competitive programming and mobility research.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">VIEW PROJECTS <span aria-hidden="true">↓</span></a>
+              <a class="btn btn-ghost" href="#contact">CONTACT ME</a>
+            </div>
+          </aside>
+        </div>
+
+        <dl class="meta-strip">
+          <div class="meta-cell">
+            <dt>ROLE</dt>
+            <dd>Incoming ATE Intern</dd>
+          </div>
+          <div class="meta-cell">
+            <dt>COMPANY</dt>
+            <dd>Accenture — Bangalore</dd>
+          </div>
+          <div class="meta-cell">
+            <dt>CP RATING</dt>
+            <dd>LC 1972 / CF 1428</dd>
+          </div>
+          <div class="meta-cell">
+            <dt>RESEARCH</dt>
+            <dd>SDMM in WSLs</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 01 / CP Profile -->
+    <section class="section" id="cp-profile" aria-labelledby="cp-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="index-num">01</span>
+            <h2 id="cp-heading">CP PROFILE</h2>
+          </div>
+          <span class="section-meta">COMPETITIVE PROGRAMMING</span>
+        </div>
+
+        <div class="cp-grid">
+          <article class="cp-card">
+            <div class="cp-card-top">
+              <span class="cp-platform">LEETCODE</span>
+              <span class="status-tag">KNIGHT</span>
+            </div>
+
+            <div class="cp-rating-row">
+              <span class="cp-rating">1972</span>
+              <span class="cp-rating-unit">RATED</span>
+            </div>
+
+            <dl class="cp-stats">
+              <div>
+                <dt>RANKING</dt>
+                <dd>Top 3%</dd>
+              </div>
+              <div>
+                <dt>BADGE</dt>
+                <dd>Knight</dd>
+              </div>
+            </dl>
+
+            <a class="cp-link" href="https://leetcode.com/" target="_blank" rel="noreferrer">
+              <span>VIEW PROFILE</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="cp-card">
+            <div class="cp-card-top">
+              <span class="cp-platform">CODEFORCES</span>
+              <span class="status-tag">EXPERT</span>
+            </div>
+
+            <div class="cp-rating-row">
+              <span class="cp-rating">1604</span>
+              <span class="cp-rating-unit">RATED</span>
+            </div>
+
+            <dl class="cp-stats">
+              <div>
+                <dt>HANDLE</dt>
+                <dd>Add handle</dd>
+              </div>
+              <div>
+                <dt>TITLE</dt>
+                <dd>CF Expert</dd>
+              </div>
+            </dl>
+
+            <a class="cp-link" href="https://codeforces.com/" target="_blank" rel="noreferrer">
+              <span>VIEW PROFILE</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="index-num">02</span>
+            <h2 id="projects-heading">PROJECTS</h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+              ALL <span class="count" data-count="all">04</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="platform">
+              PLATFORM <span class="count" data-count="platform">02</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="systems">
+              SYSTEMS <span class="count" data-count="systems">01</span>
+            </button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="tooling">
+              LANG / TOOLING <span class="count" data-count="tooling">01</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" role="region" aria-label="Selected projects">
+          <!-- 01 / Algorhythm -->
+          <article class="project-card project-card--algorhythm" data-category="platform" data-href="blog/algorhythm.html">
+            <div class="project-card-head">
+              <span class="project-num">01</span>
+              <span class="project-cat">PLATFORM</span>
+            </div>
+
+            <div class="terminal" data-terminal="algorhythm" aria-label="Algorhythm live telemetry terminal">
+              <div class="terminal-bar">
+                <div class="terminal-bar-left">
+                  <span class="terminal-dot" aria-hidden="true"></span>
+                  <span class="terminal-title">algorhythm — telemetry.tui</span>
+                </div>
+                <div class="terminal-bar-right">
+                  <button class="terminal-ctrl" type="button" data-term-toggle aria-pressed="false">PAUSE</button>
+                  <span class="terminal-badge">HISTOGRAM</span>
+                </div>
+              </div>
+              <div class="terminal-body" role="img" aria-label="Animated contest runtime histogram and solve-rate waveform">
+                <pre class="terminal-screen"></pre>
+              </div>
+            </div>
+
+            <div class="project-card-body">
+              <h3 class="project-title">
+                <a class="project-title-link" href="blog/algorhythm.html">Algorhythm</a>
+              </h3>
+              <p class="project-desc">
+                Competitive programming platform designed for problem solving, contest workflows, and structured algorithmic practice.
+              </p>
+              <div class="project-card-footer">
+                <span class="project-domain">Competitive Programming</span>
+                <div class="detail-links">
+                  <a href="blog/algorhythm.html" class="text-link">BLOG ↗</a>
+                  <a href="#" class="text-link">LIVE ↗</a>
+                  <a href="#" class="text-link">SOURCE ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 / RUNE -->
+          <article class="project-card project-card--rune" data-category="systems" data-href="blog/designing-rune.html">
+            <div class="project-card-head">
+              <span class="project-num">02</span>
+              <span class="project-cat">SYSTEMS</span>
+            </div>
+
+            <div class="terminal" data-terminal="rune" aria-label="RUNE live compute core terminal">
+              <div class="terminal-bar">
+                <div class="terminal-bar-left">
+                  <span class="terminal-dot" aria-hidden="true"></span>
+                  <span class="terminal-title">rune — kernel.tui</span>
+                </div>
+                <div class="terminal-bar-right">
+                  <button class="terminal-ctrl" type="button" data-term-toggle aria-pressed="false">PAUSE</button>
+                  <span class="terminal-badge">TORUS 3D</span>
+                </div>
+              </div>
+              <div class="terminal-body" role="img" aria-label="Rotating 3D ASCII torus and live sandbox CPU memory gauges">
+                <pre class="terminal-screen"></pre>
+              </div>
+            </div>
+
+            <div class="project-card-body">
+              <h3 class="project-title">
+                <a class="project-title-link" href="blog/designing-rune.html">RUNE</a>
+              </h3>
+              <p class="project-desc">
+                Code execution engine built to compile and run submitted code reliably with deterministic runtime handling.
+              </p>
+              <div class="project-card-footer">
+                <span class="project-domain">Code Execution Engine</span>
+                <div class="detail-links">
+                  <a href="blog/designing-rune.html" class="text-link">BLOG ↗</a>
+                  <a href="#" class="text-link">DOCS ↗</a>
+                  <a href="#" class="text-link">SOURCE ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 / Velvet and Velvex -->
+          <article class="project-card project-card--velvex" data-category="tooling" data-href="blog/velvet-to-latex.html">
+            <div class="project-card-head">
+              <span class="project-num">03</span>
+              <span class="project-cat">LANG / TOOLING</span>
+            </div>
+
+            <div class="terminal" data-terminal="velvex" aria-label="Velvet and Velvex transpiler terminal">
+              <div class="terminal-bar">
+                <div class="terminal-bar-left">
+                  <span class="terminal-dot" aria-hidden="true"></span>
+                  <span class="terminal-title">velvex — ast.tui</span>
+                </div>
+                <div class="terminal-bar-right">
+                  <button class="terminal-ctrl" type="button" data-term-toggle aria-pressed="false">PAUSE</button>
+                  <span class="terminal-badge">CUBE 3D</span>
+                </div>
+              </div>
+              <div class="terminal-body" role="img" aria-label="Rotating 3D wireframe cube with live AST depth histogram">
+                <pre class="terminal-screen"></pre>
+              </div>
+            </div>
+
+            <div class="project-card-body">
+              <h3 class="project-title">
+                <a class="project-title-link" href="blog/velvet-to-latex.html">Velvet and Velvex</a>
+              </h3>
+              <p class="project-desc">
+                Custom LaTeX-equivalent language (Velvet) paired with its transpiler (Velvex) that compiles directly to standard LaTeX output.
+              </p>
+              <div class="project-card-footer">
+                <span class="project-domain">Language &amp; Transpiler</span>
+                <div class="detail-links">
+                  <a href="blog/velvet-to-latex.html" class="text-link">BLOG ↗</a>
+                  <a href="#" class="text-link">DOCS ↗</a>
+                  <a href="#" class="text-link">SOURCE ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 / Glide -->
+          <article class="project-card project-card--glide" data-category="platform" data-href="blog/glide.html">
+            <div class="project-card-head">
+              <span class="project-num">04</span>
+              <span class="project-cat">PLATFORM</span>
+            </div>
+
+            <div class="terminal" data-terminal="glide" aria-label="Glide transfer telemetry terminal">
+              <div class="terminal-bar">
+                <div class="terminal-bar-left">
+                  <span class="terminal-dot" aria-hidden="true"></span>
+                  <span class="terminal-title">glide — relay.tui</span>
+                </div>
+                <div class="terminal-bar-right">
+                  <button class="terminal-ctrl" type="button" data-term-toggle aria-pressed="false">PAUSE</button>
+                  <span class="terminal-badge">STREAM</span>
+                </div>
+              </div>
+              <div class="terminal-body" role="img" aria-label="Animated file chunk matrix, packet flow lanes, and moving bitrate histogram">
+                <pre class="terminal-screen"></pre>
+              </div>
+            </div>
+
+            <div class="project-card-body">
+              <h3 class="project-title">
+                <a class="project-title-link" href="blog/glide.html">Glide</a>
+              </h3>
+              <p class="project-desc">
+                File upload and sharing platform engineered for clean, fast transfers and straightforward link distribution.
+              </p>
+              <div class="project-card-footer">
+                <span class="project-domain">File Upload &amp; Sharing</span>
+                <div class="detail-links">
+                  <a href="blog/glide.html" class="text-link">BLOG ↗</a>
+                  <a href="#" class="text-link">LIVE ↗</a>
+                  <a href="#" class="text-link">SOURCE ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Experience -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="index-num">03</span>
+            <h2 id="experience-heading">EXPERIENCE</h2>
+          </div>
+          <span class="section-meta">WORK HISTORY</span>
+        </div>
+
+        <div class="entry-list">
+          <article class="entry-row">
+            <div class="entry-status">
+              <span class="status-pill status-pill--accent">
+                <span class="status-dot" aria-hidden="true"></span>
+                UPCOMING
+              </span>
+            </div>
+
+            <div class="entry-main">
+              <h3 class="entry-title">Advanced Technology Engineer Intern</h3>
+              <p class="entry-org">
+                <span class="org-badge" aria-hidden="true">
+                  <svg class="org-logo" viewBox="0 0 24 24" width="14" height="14" fill="none">
+                    <path d="M5 4.5L19 12L5 19.5V15.3L11.6 12L5 8.7V4.5Z" fill="#A100FF" />
+                  </svg>
+                </span>
+                <span>Accenture</span>
+              </p>
+            </div>
+
+            <div class="entry-meta">
+              <span class="detail-label">LOCATION</span>
+              <span>Bangalore, India</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Research -->
+    <section class="section" id="research" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="index-num">04</span>
+            <h2 id="research-heading">RESEARCH</h2>
+          </div>
+          <span class="section-meta">ACTIVE INQUIRY</span>
+        </div>
+
+        <div class="entry-list">
+          <article class="entry-row entry-row--research">
+            <div class="entry-status">
+              <span class="status-pill">ONGOING</span>
+            </div>
+
+            <div class="entry-main">
+              <h3 class="entry-title">Software Defined Mobility Management in WSLs</h3>
+              <p class="entry-desc">
+                Ongoing research exploring software-defined approaches to mobility management in Wireless Sensor / Local networks (WSLs). Update this line with your abstract, advisors, or draft link when ready.
+              </p>
+            </div>
+
+            <div class="entry-meta">
+              <span class="detail-label">AREA</span>
+              <span>Networking / SDMM</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Contact Me -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="index-num">05</span>
+            <h2 id="contact-heading">CONTACT ME</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-primary">
+            <p class="contact-prompt">Open to engineering discussions, research collaborations, and opportunities.</p>
+            <a class="contact-email" href="mailto:atharvjack3@gmail.com">atharvjack3@gmail.com</a>
+            <div class="contact-actions">
+              <button class="btn btn-primary" type="button" id="copy-email" data-email="atharvjack3@gmail.com">
+                COPY EMAIL
+              </button>
+              <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <ul class="social-list" aria-label="External links">
+            <li>
+              <a href="https://leetcode.com/" target="_blank" rel="noreferrer">
+                <span>LEETCODE</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://codeforces.com/" target="_blank" rel="noreferrer">
+                <span>CODEFORCES</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">
+                <span>GITHUB</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+                <span>LINKEDIN</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Blog -->
+    <section class="section section-blog" id="blog" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-label">
+            <span class="index-num">06</span>
+            <h2 id="blog-heading">BLOG</h2>
+          </div>
+          <span class="section-meta">NOTES &amp; ESSAYS</span>
+        </div>
+
+        <div class="blog-grid">
+          <a class="blog-card" href="blog/algorhythm.html">
+            <div class="blog-card-top">
+              <span class="blog-num">001</span>
+              <span class="blog-tag">PLATFORM</span>
+            </div>
+            <h3 class="blog-title">Building Algorhythm: A Competitive Programming Platform</h3>
+            <p class="blog-excerpt">
+              Starter post template detailing problem evaluation pipelines, live contest leaderboards, and judging workflows.
+            </p>
+            <div class="blog-card-footer">
+              <time datetime="2026-12-19">DEC 2026</time>
+              <span class="blog-cta">READ <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="blog-card" href="blog/designing-rune.html">
+            <div class="blog-card-top">
+              <span class="blog-num">002</span>
+              <span class="blog-tag">SYSTEMS</span>
+            </div>
+            <h3 class="blog-title">Notes on Designing a Code Execution Engine</h3>
+            <p class="blog-excerpt">
+              Starter post template covering isolation, timeouts, and deterministic output handling behind RUNE.
+            </p>
+            <div class="blog-card-footer">
+              <time datetime="2026-12-19">DEC 2026</time>
+              <span class="blog-cta">READ <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="blog-card" href="blog/velvet-to-latex.html">
+            <div class="blog-card-top">
+              <span class="blog-num">003</span>
+              <span class="blog-tag">COMPILERS</span>
+            </div>
+            <h3 class="blog-title">From Velvet to LaTeX: Building Velvex</h3>
+            <p class="blog-excerpt">
+              Starter post template outlining syntax ergonomics, parsing trade-offs, and clean LaTeX transpilation.
+            </p>
+            <div class="blog-card-footer">
+              <time datetime="2026-11-28">NOV 2026</time>
+              <span class="blog-cta">READ <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="blog-card" href="blog/glide.html">
+            <div class="blog-card-top">
+              <span class="blog-num">004</span>
+              <span class="blog-tag">PLATFORM</span>
+            </div>
+            <h3 class="blog-title">Engineering Glide: Fast File Upload &amp; Sharing</h3>
+            <p class="blog-excerpt">
+              Starter post template covering multi-part chunking, checksum verification, and ephemeral share links.
+            </p>
+            <div class="blog-card-footer">
+              <time datetime="2026-12-08">DEC 2026</time>
+              <span class="blog-cta">READ <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="blog-card" href="blog/cp-heuristics.html">
+            <div class="blog-card-top">
+              <span class="blog-num">005</span>
+              <span class="blog-tag">ALGORITHMS</span>
+            </div>
+            <h3 class="blog-title">Reaching LeetCode Knight &amp; CF Specialist</h3>
+            <p class="blog-excerpt">
+              Starter post template documenting practice structure, upsolving habits, and contest review patterns.
+            </p>
+            <div class="blog-card-footer">
+              <time datetime="2026-10-14">OCT 2026</time>
+              <span class="blog-cta">READ <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>ATHARV DUBEY</span>
+      
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

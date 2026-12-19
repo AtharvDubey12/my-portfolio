@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes on Designing a Code Execution Engine — Atharv</title>
+  <meta name="description" content="Starter blog post template covering the design notes behind RUNE." />
+  <meta name="theme-color" content="#000000" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lexend:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../styles.css" />
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-grid">
+      <a class="brand" href="../index.html" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">ATHARV</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html#cp-profile">CP</a>
+        <a href="../index.html#projects">PROJECTS</a>
+        <a href="../index.html#experience">EXPERIENCE</a>
+        <a href="../index.html#research">RESEARCH</a>
+        <a href="../index.html#contact">CONTACT</a>
+        <a href="../index.html#blog" class="is-active">BLOG</a>
+      </nav>
+
+      <div class="header-meta" aria-label="Status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="meta-text">BLOG</span>
+        <span class="meta-divider" aria-hidden="true">/</span>
+        <time class="meta-time" id="local-time" datetime="">--:--:--</time>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="article-main">
+    <div class="container">
+      <a class="article-back" href="../index.html#blog">← BACK TO BLOG</a>
+
+      <header class="article-header">
+        <div class="article-meta-bar">
+          <span>NO. 001</span>
+          <span>SYSTEMS</span>
+          <time datetime="2026-12-19">DEC 19, 2026</time>
+          <span>TEMPLATE</span>
+        </div>
+        <h1 class="article-title">Notes on Designing a Code Execution Engine</h1>
+        <p class="article-subtitle">
+          Starter post template covering isolation, timeouts, and deterministic output handling behind RUNE.
+        </p>
+      </header>
+
+      <article class="article-body">
+        <div class="article-note">
+          This is a standalone HTML blog page template. Edit the copy below or duplicate this file to publish a new post, then add a matching <code>.blog-card</code> in <code>index.html</code>.
+        </div>
+
+        <h2>01 / Why Write an Execution Engine</h2>
+        <p>
+          Replace this paragraph with the motivation behind RUNE, the workloads it targets, and what constraints shaped the architecture from the start.
+        </p>
+
+        <h2>02 / Core Constraints</h2>
+        <ul>
+          <li>Predictable execution limits (CPU time, wall clock, and memory).</li>
+          <li>Clean separation between compilation and execution stages.</li>
+          <li>Structured, machine-readable verdicts and error reporting.</li>
+        </ul>
+
+        <h2>03 / Next Notes</h2>
+        <p>
+          Add code snippets, diagrams, or benchmark observations here using standard semantic HTML elements.
+        </p>
+      </article>
+
+      <nav class="article-nav" aria-label="Post navigation">
+        <a href="algorhythm.html">← PREV: ALGORHYTHM</a>
+        <a href="velvet-to-latex.html">NEXT: VELVET TO LATEX →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>© <span id="year">2026</span> ATHARV</span>
+      <span>SET IN LEXEND</span>
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
