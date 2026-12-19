@@ -581,25 +581,25 @@ button {
 
 /* Distinct dark terminal themes */
 .project-card--algorhythm {
-  --term-bg: #030c09;
-  --term-bar: #071711;
-  --term-border: #123326;
-  --term-accent: #34d399;
-  --term-peak: #a7f3d0;
-  --term-ink: #d1fae5;
-  --term-mid: #10b981;
-  --term-dim: #3d6b58;
+  --term-bg: #0c0303;
+  --term-bar: #170707;
+  --term-border: #331212;
+  --term-accent: #d33434;
+  --term-peak: #f3a7a7;
+  --term-ink: #f89e9e;
+  --term-mid: #540404;
+  --term-dim: #940c0c;
 }
 
 .project-card--rune {
-  --term-bg: #100802;
-  --term-bar: #1c1005;
+  --term-bg: #100602;
+  --term-bar: #1c0d05;
   --term-border: #3d240e;
-  --term-accent: #f59e0b;
-  --term-peak: #fde68a;
-  --term-ink: #fef3c7;
-  --term-mid: #d97706;
-  --term-dim: #734c24;
+  --term-accent: #f55d0b;
+  --term-peak: #fdae8a;
+  --term-ink: #fed4c7;
+  --term-mid: #d95306;
+  --term-dim: #733824;
 }
 
 .project-card--velvex {
@@ -804,11 +804,42 @@ button {
 }
 
 .project-desc {
-  margin: 0 0 1.5rem;
+  margin: 0 0 1.25rem;
   font-size: 0.92rem;
   font-weight: 300;
   line-height: 1.6;
   color: var(--ink-muted);
+}
+
+.project-stack {
+  list-style: none;
+  margin: 0 0 1.35rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.project-stack li {
+  padding: 0.24rem 0.55rem;
+  font-family: "JetBrains Mono", "Cascadia Mono", Consolas, ui-monospace, monospace;
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--term-ink);
+  background: var(--term-bar);
+  border: 1px solid var(--term-border);
+  transition: border-color var(--t-fast), color var(--t-fast);
+}
+
+.project-card:hover .project-stack li {
+  border-color: var(--term-dim);
+}
+
+.project-stack .stack-placeholder {
+  color: var(--term-dim);
+  border-style: dashed;
 }
 
 .project-card-footer {
